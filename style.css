@@ -229,3 +229,82 @@ main{padding:0}
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* ---------- slim hero (sub-pages) ---------- */
+.hero.slim .wrap{padding-top:64px;padding-bottom:48px}
+.hero.slim h1{font-size:clamp(2rem,4.4vw,2.9rem)}
+
+/* ---------- sub-navigation (inside the AirportSim section) ---------- */
+.subnav{background:var(--charcoal-2);border-bottom:1px solid var(--line-dark)}
+.subnav .wrap{display:flex;flex-wrap:wrap;gap:4px;padding-top:10px;padding-bottom:10px}
+.subnav a{
+  color:#D8D8DC;text-decoration:none;font-size:.92rem;font-weight:500;
+  padding:7px 13px;border-radius:8px;
+}
+.subnav a:hover{color:var(--white);background:var(--charcoal-3);text-decoration:none}
+.subnav a[aria-current="page"]{color:var(--gold-soft);background:var(--charcoal-3)}
+.subnav .label{
+  color:var(--muted-dark);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  align-self:center;margin-right:10px;
+}
+
+/* ---------- feature rows (image + text, alternating) ---------- */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
+.feature:first-of-type{border-top:0;padding-top:8px}
+@media(max-width:900px){.feature{grid-template-columns:1fr;gap:20px}}
+.feature figure{margin:0}
+.feature figure img{
+  width:100%;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);aspect-ratio:16/9;object-fit:cover;
+}
+.feature figure figcaption{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+.feature figure figcaption strong{color:var(--ink);font-weight:600}
+.feature.flip figure{order:2}
+@media(max-width:900px){.feature.flip figure{order:0}}
+.feature h3{font-size:1.45rem;margin-bottom:.4em}
+.feature p{color:var(--muted)}
+.feature p strong{color:var(--ink);font-weight:600}
+.feature .eyebrow{margin-bottom:8px}
+
+/* ---------- media gallery ---------- */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.media-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.media-grid{grid-template-columns:1fr}}
+.media-grid figure.shot img{aspect-ratio:16/9}
+
+/* ---------- in-this-section list ---------- */
+.toc{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:22px 26px;
+}
+.toc h3{margin:0 0 10px;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc li{margin:8px 0}
+.toc a{color:var(--ink);font-weight:600;text-decoration:none}
+.toc a:hover{color:var(--gold);text-decoration:underline}
+.toc .note{font-size:.88rem;color:var(--muted);margin:12px 0 0}
+
+/* ---------- key-value facts on dark ---------- */
+.section-dark .fact .v{color:var(--white)}
+.section-dark .fact .k{color:var(--muted-dark)}
+
+/* ---------- wide figure ---------- */
+figure.wide{margin:0}
+figure.wide img{width:100%;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+figure.wide figcaption{font-size:.88rem;color:var(--muted);margin-top:10px}
+figure.wide figcaption strong{color:var(--ink);font-weight:600}
+
+/* ---------- two-column prose ---------- */
+.prose{max-width:68ch}
+.prose p{color:var(--muted)}
+.prose p strong{color:var(--ink);font-weight:600}
+.prose h3{margin-top:1.6em}
+
+/* ---------- two-column card grid ---------- */
+.cards.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.cards.two{grid-template-columns:1fr}}
+.cards .card-link{display:block;text-decoration:none;color:inherit}
+.cards .card-link:hover{border-color:var(--gold);text-decoration:none}
+.cards .card-link h3{color:var(--ink)}
+.cards .card-link:hover h3{color:var(--gold)}
+.cards .card-link .go{color:var(--gold);font-weight:600;font-size:.95rem;margin:12px 0 0}

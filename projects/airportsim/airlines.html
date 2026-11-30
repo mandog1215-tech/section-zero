@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Airlines — AirportSim — Section Zero Interactive</title>
+<meta name="description" content="In AirportSim, airlines are the other players. Contracts, negotiations, satisfaction, interlining, kind demands, military and charters, and helicopters — how the airlines of AirportSim work.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=20261130">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <img class="mark" src="../../favicon.svg" alt="Section Zero Interactive" width="40" height="40">
+      <span class="word">SECTION ZERO<small>INTERACTIVE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../" aria-current="page">AirportSim</a>
+      <a href="../../studio.html">The Studio</a>
+      <a href="../../development/">Roadmap</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="AirportSim sections">
+  <div class="wrap">
+    <span class="label">AirportSim</span>
+    <a href="../">Overview</a>
+    <a href="./" aria-current="page">The Airlines</a>
+    <a href="world.html">The Living World</a>
+    <a href="media.html">Screenshots</a>
+    <a href="../../development/">Roadmap</a>
+  </div>
+</nav>
+
+<section class="hero slim">
+  <img class="hero-img" src="img/shot-airline-detail.jpg" alt="A Verro Airways aircraft on the stand at Detroit, with its detail panel open">
+  <div class="wrap">
+    <p class="eyebrow">AirportSim — Stage 3, complete</p>
+    <h1>The Airlines</h1>
+    <p class="sub">Airlines are the other players. They arrive with their own needs, they negotiate, they watch how the airport treats them, and they stay or leave on what the airport actually did.</p>
+  </div>
+</section>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="prose" style="margin-top:0">
+        <p><strong>Airlines Are the Other Players.</strong> That is the design of AirportSim, and Stage 3 is where it is built. The airlines are not scenery and they are not a script. Each one is a customer and a partner with its own needs, its own terms, and its own memory of how the airport has treated it. They react only to what the airport actually did — never to hidden dice — and they change their minds slowly, in both directions.</p>
+        <p>Below is how it works, system by system, as it stands in the game today.</p>
+      </div>
+      <div class="feature">
+        <figure>
+          <img src="img/shot-contracts.jpg" alt="The Airline Deals window, showing twelve signed contracts with their terms" width="1280" height="720" loading="lazy">
+          <figcaption><strong>Twelve signed, 43 of 1,360 slots.</strong> Each contract carries its terms — duration, gates, daily rate, minimum revenue guarantee, penalty.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Contracts</p>
+          <h3>Every airline signs a deal</h3>
+          <p>An airline only flies to an airport it has a signed deal with. The deal is the contract: <strong>how long it lasts</strong> (a year, five years), <strong>what gates it gets</strong> (common, preferred, or exclusive), <strong>how much it pays per day</strong>, <strong>a minimum revenue guarantee</strong> — the airport promises the airline a floor, and pays the difference if the flights earn less — and <strong>a penalty</strong> if the airport breaks the deal.</p>
+          <p>A large airport can hold twelve airlines at once, across hundreds of slots. The deals window is the airport's business: which airlines are signed, on what terms, and when each deal ends.</p>
+        </div>
+      </div>
+      <div class="feature flip">
+        <figure>
+          <img src="img/shot-negotiation.jpg" alt="The Airline Deals window, with Andor Jet's offer countered and the message that Andor Jet accepted the counter" width="1280" height="720" loading="lazy">
+          <figcaption><strong>Andor Jet accepts your counter: fees &times;1.10.</strong> Counter an offer, and the airline may accept — or walk away.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Negotiations</p>
+          <h3>Offers are negotiated, not taken or left</h3>
+          <p>When an airline makes an offer, the airport can <strong>sign it, counter it, or decline it</strong>. A counter proposes different terms — a higher fee, a different duration — and the airline answers: it may accept the counter, or it may walk away. The negotiation is real, and it is visible: the offer, the counter, and the airline's answer are all on screen.</p>
+          <p>That is the game at its most direct — the airport and an airline, at a table, deciding whether to do business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="feature">
+        <figure>
+          <img src="img/shot-satisfaction.jpg" alt="The dashboard's Airlines tab, showing each airline's on-time performance, mood, and contract" width="1280" height="800" loading="lazy">
+          <figcaption><strong>On-time performance, mood, contract.</strong> Each airline's satisfaction is measured by its on-time performance — and it changes slowly.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Satisfaction</p>
+          <h3>Airlines remember how they were treated</h3>
+          <p>Each airline's satisfaction is measured by <strong>its on-time performance</strong> — how often its flights leave on time — and it moves slowly, in both directions. A good week lifts an airline a little; a bad week lowers it a little. There is no single flight that makes or breaks a relationship, and no hidden mood: the number is the airline's record, and the airline's record is what the airport did.</p>
+          <p>The dashboard shows it plainly: on-time performance, mood, and contract, side by side, for every airline at the airport.</p>
+        </div>
+      </div>
+      <div class="feature flip">
+        <figure>
+          <img src="img/shot-kind-demands.jpg" alt="Alpine Connect's detail, with its Wants line stating what the airline wants from the airport" width="1280" height="720" loading="lazy">
+          <figcaption><strong>Alpine Connect wants a widebody and two weekly slots.</strong> The airline says what it wants; the airport decides whether to provide it.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Kind demands</p>
+          <h3>Each airline wants something specific</h3>
+          <p>Not every airline wants the same thing. One wants a widebody aircraft on its routes; another wants two weekly slots; another wants a particular kind of gate. The airline <strong>says what it wants</strong> — the "Wants" line on its detail — and the airport decides whether to provide it. Meeting a demand is how an airport keeps an airline; ignoring it is how one drifts away.</p>
+          <p>The demands are specific and visible, never vague. The airport always knows what it is being asked for.</p>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:48px">
+        <p class="eyebrow">Also in Stage 3</p>
+        <hr class="rule">
+        <h2>More than scheduled flights</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="img/shot-night-rain.jpg" alt="Detroit at night in the rain, twelve flights on the strips, the airlines working side by side" loading="lazy">
+          <div class="card-body">
+            <h3>Interlining &amp; codeshare</h3>
+            <p>A passenger can arrive on one airline and leave on another. The connection only happens where the airport has made the two airlines' schedules meet — and the feed shows the connection, airline by airline.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/shot-military-final.jpg" alt="A Royal Air Force C-17 on final approach to Detroit" loading="lazy">
+          <div class="card-body">
+            <h3>Military &amp; charters</h3>
+            <p>Military aircraft fly in too — a Royal Air Force C-17 on final at Detroit — and so do charters, like an A380 parked at a remote stand for a twenty-two-minute turn. They use the same airport, on their own terms.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/shot-helicopter-final.jpg" alt="A Sikorsky S-76 helicopter on short final at Detroit" loading="lazy">
+          <div class="card-body">
+            <h3>Helicopters</h3>
+            <p>Helicopters fly in as well — an S-76 on short final at a hundred and seventy-three feet. For now they use runways and stands like general aviation; dedicated helipads come later, in Stage 5.</p>
+          </div>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:36px">
+        <h3>The booking law</h3>
+        <p>Underneath all of it is one rule, and it is simple: <strong>an airline only books a flight when it has a signed deal and a gate to use.</strong> A booking is a request the airline makes; the airport's deals and its gates are what make the request possible. Nothing appears from nowhere, and nothing is hidden — the deals, the gates, and the flights are all on screen, and they all agree with each other.</p>
+        <p>That is the whole of Stage 3. The airlines are the other players, and now they play.</p>
+      </div>
+      <div class="callout" style="margin-top:36px">
+        <p class="eyebrow">Current status</p>
+        <h3>Stage 3 (Airlines) is complete. Stage 4 (Passengers) is in progress.</h3>
+        <p>The passengers are next. <a href="../../development/">See the roadmap &rarr;</a></p>
+      </div>
+      <p style="margin-top:28px"><a class="btn outline" href="../">Back to AirportSim</a>&nbsp;&nbsp;<a class="btn" href="world.html">The Living World &rarr;</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <h3>Section Zero Interactive</h3>
+      <p>Section Zero Interactive is an independent game studio. The games on this site are its work, presented here as they stand.</p>
+      <p class="fine">&copy; 2026 Section Zero Interactive.</p>
+    </div>
+    <div>
+      <h3>The Game</h3>
+      <ul>
+        <li><a href="../">AirportSim</a></li>
+        <li><a href="./">The Airlines</a></li>
+        <li><a href="world.html">The Living World</a></li>
+        <li><a href="media.html">Screenshots</a></li>
+        <li><a href="../../development/">Roadmap</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>The Studio</h3>
+      <ul>
+        <li><a href="../../studio.html">The Studio</a></li>
+        <li><a href="../../index.html">Home</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

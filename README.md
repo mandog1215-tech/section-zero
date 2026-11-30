@@ -15,9 +15,13 @@ captures — no toys, no live wire, no screensaver.
 ## Structure
 
 - Root pages: `index.html` (home), `studio.html` (the studio),
-  `style.css` (the whole design).
-- `projects/airportsim/` — the game: `index.html` plus the screenshots
-  in `img/` (all real captures from the 7.0 'Latitude' build).
+  `style.css` (the whole design system).
+- `projects/airportsim/` — the game, in depth: `index.html`
+  (overview), `airlines.html` (the airlines — the signature),
+  `world.html` (the living world), `media.html` (eleven
+  screenshots), plus the screenshots in `img/` (all real captures
+  from the 7.0 'Latitude' build). A sub-navigation bar ties the
+  four AirportSim pages together.
 - `development/` — the roadmap: every stage from the restructure to
   the first public release, and where the game stands now.
 
@@ -58,6 +62,21 @@ live site is the published thing.
   per-system sub-pages — is gone. The new site is four pages
   (Home, AirportSim, The Studio, Roadmap) in charcoal and aged
   gold, with real game screenshots.
+- Overhauled the same day at Andrew's upgraded order ("I want a
+  massive, through professional, long thought out overhaul and
+  design of the website. Take your time."): the site grew to seven
+  pages. Three new pages under AirportSim — The Airlines (contracts,
+  negotiations, satisfaction, interlining, kind demands, military
+  and charters, helicopters, the booking law), The Living World
+  (4,531 real airports, 65 aircraft types, weather and day and
+  night, Diesel Engine 1.0, the roles), and Screenshots (eleven
+  captures) — a sub-navigation bar tying the AirportSim section
+  together, a "Go deeper" section on the home page, and seven new
+  screenshots (night rain, charter, contracts, negotiation,
+  satisfaction, kind demands, menu). The design system was deepened
+  (slim heroes, feature rows, media gallery, two-column cards) and
+  the three new pages were rebuilt to the site's own header, hero,
+  and footer — one template, one design system, throughout.
 - The next content update happens only when there is a real reason:
   a release, a big status change, or something Andrew asks for.
   Do not update the site on a schedule.
