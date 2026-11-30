@@ -3,158 +3,199 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Section Zero Interactive — An Independent Game Studio</title>
-<meta name="description" content="Section Zero Interactive is an independent game studio. AirportSim is its game: an airport sandbox where the airlines themselves are the other players.">
+<title>Section Zero Interactive — AirportSim</title>
+<meta name="description" content="Section Zero Interactive is an independent game studio. AirportSim is its game: an airport management simulation where the airlines themselves are the other players. Version 7.0 'Latitude', Windows native, in development.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Bungee&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261114">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261130">
 </head>
-<body data-rain="mix">
+<body>
 
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <img class="mark" src="favicon.svg" alt="" width="46" height="46">
+      <img class="mark" src="favicon.svg" alt="Section Zero Interactive" width="40" height="40">
       <span class="word">SECTION ZERO<small>INTERACTIVE</small></span>
     </a>
     <nav class="main-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Front Door</a>
-      <a href="studio.html">The Studio</a>
+      <a href="index.html" aria-current="page">Home</a>
       <a href="projects/airportsim/">AirportSim</a>
-      <a href="development/">Development</a>
-      <a href="engine-lab/">Engine Lab</a>
-      <a href="desktop.html">Desktop</a>
-      <button class="saver-btn" type="button">★ After Dark</button>
+      <a href="studio.html">The Studio</a>
+      <a href="development/">Roadmap</a>
     </nav>
   </div>
 </header>
-<div class="ticker" aria-hidden="true"><div class="track">
-  <span>AIRPORTSIM 7.0 'LATITUDE' — IN CLOSED TESTING <b>★</b> 4,531 AIRPORTS <b>★</b> 58 AIRCRAFT TYPES <b>★</b> THE AIRLINES PLAY BACK <b>★</b></span>
-  <span>AIRPORTSIM 7.0 'LATITUDE' — IN CLOSED TESTING <b>★</b> 4,531 AIRPORTS <b>★</b> 58 AIRCRAFT TYPES <b>★</b> THE AIRLINES PLAY BACK <b>★</b></span>
-</div></div>
 
-<main class="wrap">
+<section class="hero">
+  <img class="hero-img" src="projects/airportsim/img/hero-detroit-day.jpg" alt="AirportSim in daylight — Detroit Metropolitan Wayne County Airport from above: runways, taxiways, the terminal with aircraft at the stands, and flights on approach">
+  <div class="wrap">
+    <p class="eyebrow">Section Zero Interactive — AirportSim 7.0 &lsquo;Latitude&rsquo;</p>
+    <h1>AirportSim</h1>
+    <p class="sub">Build and run an airport. The airlines are the other players.</p>
+    <div class="hero-badges">
+      <span class="badge solid">Version 7.0 &lsquo;Latitude&rsquo;</span>
+      <span class="badge">Windows native</span>
+      <span class="badge">In development</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn" href="projects/airportsim/">About AirportSim</a>
+      <a class="btn ghost" href="development/">The road to release</a>
+    </div>
+    <p class="hero-note">In closed testing. <strong>No public download yet</strong> — the finished game will be announced here when it is ready.</p>
+  </div>
+</section>
 
-  <section class="masthead">
-    <p class="over">AN INDEPENDENT GAME STUDIO</p>
-    <h1>Section <span class="hl-red">Zero</span> <span class="hl-blue">Inter</span><span class="hl-teal">active</span></h1>
-    <p class="sub">One game, built and tested in-house: AirportSim, an airport sandbox where the airlines themselves are the other players. A thing is finished when it is ready — not when the calendar says so.</p>
-    <div class="mast-badges">
-      <span class="tag sun">AIRPORTSIM 7.0 — IN CLOSED TESTING</span>
-      <span class="tag teal">4,531 AIRPORTS</span>
-      <span class="tag red">58 AIRCRAFT TYPES</span>
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The game</p>
+        <hr class="rule">
+        <h2>An airport, run like it matters</h2>
+        <p class="lede">AirportSim is an airport management simulation. You take charge of a real airport — its runways, its gates, its money, its reputation — and you keep it running, day after day, season after season. Aircraft arrive with somewhere to be. Passengers expect to get there. And the airlines keep score of how you treat them.</p>
+        <p class="lede">It is built to be played three ways at once: as a sandbox, where you poke the world and watch it stay truthful; as a tycoon game, where fees, contracts and route politics are the long game; and as a tower, where you can work arrivals and departures by hand. Depth is there for whoever wants it — and never forced on whoever doesn&rsquo;t.</p>
+      </div>
     </div>
   </section>
 
-  <section class="act" aria-labelledby="pulse-title-h">
-    <div class="pulse">
-      <span class="onair"><span class="dot"></span><span id="pulse-onair"> TONIGHT AT THE STUDIO</span></span>
-      <h2 id="pulse-title">Loading tonight's wire…</h2>
-      <p id="pulse-body"></p>
-      <div class="pulse-grid" id="pulse-stats"></div>
-      <div class="pulse-grid" style="grid-template-columns:1fr">
-        <div class="stat">
-          <div class="k" id="pulse-clock-label">ELAPSED</div>
-          <div class="v" id="pulse-clock">—</div>
-          <div class="n">Counted from the moment the run was called. Pulse last set <span id="pulse-date"></span>.</div>
+  <section class="section section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow on-dark">The signature</p>
+        <hr class="rule">
+        <h2>The airlines are the other players</h2>
+        <p class="lede">In most management games the customers are weather — they blow in, they blow out. In AirportSim the airlines are opponents and partners with memories. Each one keeps a ledger of its life at your airport, and acts on it.</p>
+      </div>
+      <div class="grid three">
+        <div class="card on-dark">
+          <span class="num">CONTRACTS</span>
+          <h3>Contracts, negotiated</h3>
+          <p>Airlines sign contracts with real terms: duration, gate tenure, revenue guarantees, early-exit penalties, renewal. Offers sit on the board, expire, and can be countered — and a countered airline answers from its leverage, not from a dice roll.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">SATISFACTION</span>
+          <h3>Slow, and sticky</h3>
+          <p>Happiness moves once a day, driven by on-time performance, delays, fees and staffing. One bad day moves it a few points. It takes weeks of bad running to lose an airline — and when one walks away, it can tell you exactly why, in one plain sentence.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">PARTNERSHIPS</span>
+          <h3>Interlining &amp; codeshare</h3>
+          <p>Airlines interline and codeshare with each other, feeding passengers onto each other&rsquo;s flights. Bags are checked through on protected connections, and a missed connection rebooks free when it is protected — and costs the passenger when it is not.</p>
         </div>
       </div>
-      <figure>
-        <img id="pulse-shot-img" src="projects/airportsim/img/field-day.jpg" alt="Wide aerial view of an AirportSim airfield from directly above: two runways crossing green fields, the taxiway web, a small terminal, and one jet taxiing out">
-        <figcaption id="pulse-shot-cap"></figcaption>
-      </figure>
     </div>
   </section>
 
-  <section class="act" aria-labelledby="worlds-h">
-    <div class="act-head">
-      <span class="kicker">THE GAME</span>
-      <h2 id="worlds-h">AirportSim, the studio's game</h2>
-    </div>
-    <div class="grid two">
-
-      <article class="hall" style="--acc:var(--cobalt);grid-column:1/-1">
-        <div class="hall-top"><span class="mono">THE AIRFIELD</span><span class="mono">7.0 'LATITUDE'</span></div>
-        <figure><img src="projects/airportsim/img/field-atlanta.jpg" alt="Aerial view of an AirportSim airport at Atlanta, runways and taxiways busy with arriving traffic" loading="lazy"></figure>
-        <div class="hall-body">
-          <h3>AirportSim</h3>
-          <div class="statusline"><span class="tag sun">7.0 'LATITUDE' — CLOSED TEST COPY</span><span class="tag ink">IN CLOSED TESTING</span></div>
-          <p>An airport run like a small, stubborn country. Aircraft arrive with somewhere to be, airlines keep score of how you treat them, and every lever — tower, timetable, bank account, weather itself — sits within your reach. The markings and collision work are closed, the ground now renders from baked chunks at roughly twice the test-frame speed, and a brand-new interface — designed from a blank page — is drawn but not yet built. The 7.0 'Latitude' closed test copy is the Windows build, in closed testing.</p>
-          <p class="go"><a class="btn blue" href="projects/airportsim/">Enter the airfield</a></p>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The living world</p>
+        <hr class="rule">
+        <h2>Real airports. Real aircraft. A world that keeps its own score.</h2>
+        <p class="lede">AirportSim is built on real data and a hand-rolled engine, Diesel Engine 1.0 — written in C, on SDL3, by the studio. The world is simulated in full: aircraft, contracts, weather, money, memory — and it can be run headlessly, thousands of times, by tests that never open a window.</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <div class="v">4,531</div>
+          <div class="k">Real airports in the catalogue</div>
         </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="act" aria-labelledby="exhibit-h">
-    <div class="act-head">
-      <span class="kicker">ABOUT THE STUDIO</span>
-      <h2 id="exhibit-h">An independent game studio</h2>
-    </div>
-    <div class="card">
-      <p class="lede">Section Zero Interactive is an independent game studio. Its games are built and tested in-house, and presented here as they stand — the finished, the unfinished and the shelved, all on the record. More games will join this page as they finish.</p>
-      <p style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn" href="studio.html">About the studio</a> <a class="btn white" href="development/">Development</a></p>
-    </div>
-  </section>
-
-  <section class="act" aria-labelledby="toys-h">
-    <div class="act-head">
-      <span class="kicker">PLEASE TOUCH</span>
-      <h2 id="toys-h">The play corner</h2>
-    </div>
-    <div class="grid three">
-      <div class="card">
-        <h3>🖥️ The Studio Desktop</h3>
-        <p>A little desk of our own, with draggable windows, a ticking clock and tonight's notes pinned inside. It behaves the way desktops did when they were fun.</p>
-        <p><a class="btn teal" href="desktop.html">Sit at the desk</a></p>
-      </div>
-      <div class="card">
-        <h3>✈️ The Landing Strip</h3>
-        <p>On the AirportSim page a small airfield waits for you to talk a jet down onto the numbers. One button, one approach, one very satisfying rollout.</p>
-        <p><a class="btn blue" href="projects/airportsim/#toy">Talk her down</a></p>
-      </div>
-      <div class="card">
-        <h3>★ After Dark</h3>
-        <p>Leave any page alone for a couple of minutes and the stars come out. Or don't wait — the button in the header drops the lights whenever you like.</p>
-        <p><button class="btn white saver-btn" type="button">Lights down now</button></p>
+        <div class="fact">
+          <div class="v">65</div>
+          <div class="k">Aircraft types, from airliners to helicopters</div>
+        </div>
+        <div class="fact">
+          <div class="v">7.0</div>
+          <div class="k">Version &lsquo;Latitude&rsquo; — Windows native</div>
+        </div>
+        <div class="fact">
+          <div class="v">Stage 3</div>
+          <div class="k">Airlines complete — Passengers in progress</div>
+        </div>
       </div>
     </div>
   </section>
 
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">From the game</p>
+        <hr class="rule">
+        <h2>The field, as it stands</h2>
+        <p class="lede">Captures from the 7.0 &lsquo;Latitude&rsquo; build, running on Windows.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="projects/airportsim/img/shot-military-final.jpg" alt="A C-17 Globemaster, flight RRR67, on final approach to runway 04L at Detroit in AirportSim" loading="lazy">
+          <figcaption><strong>Military, on final.</strong> A C-17 Globemaster — one of the military flights that now fly by country — on final approach at Detroit.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="projects/airportsim/img/shot-airline-detail.jpg" alt="The airline detail for Verro Airways in AirportSim, showing its interline count, fleet, and finances" loading="lazy">
+          <figcaption><strong>The airline, in detail.</strong> Verro Airways — its fleet, its finances, and the interline partnerships it holds at your airport.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="projects/airportsim/img/shot-helicopter-final.jpg" alt="A Sikorsky S-76 helicopter, flight N776TY, on short final over the airport in AirportSim" loading="lazy">
+          <figcaption><strong>Helicopters, in the traffic.</strong> An S-76 on short final — helicopters now fly short hops alongside the airliners.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="callout">
+        <p class="eyebrow">Current status</p>
+        <h3>Stage 3 (Airlines) complete. Stage 4 (Passengers) in progress.</h3>
+        <p>AirportSim 7.0 &lsquo;Latitude&rsquo; is in closed testing on Windows. The airlines stage is finished — contracts, negotiations, satisfaction, interlining, kind demands, military, charters and helicopters are all in the game. Passengers are being built now. There is no public download yet and no release date: the finished game will be announced here when it is ready. A game is finished when it is ready — not when the calendar says so.</p>
+        <p><a class="btn dark" href="development/">See the full roadmap</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <p class="eyebrow">The studio</p>
+          <hr class="rule">
+          <h2>Section Zero Interactive</h2>
+          <p class="lede">An independent game studio. One game, built and tested in-house — and presented here as it stands.</p>
+        </div>
+        <div>
+          <p>Section Zero Interactive owns its games outright and builds them in-house — design, code, testing and art, all under one roof. AirportSim is its game. More games will join this site as they finish.</p>
+          <p><a class="btn outline" href="studio.html">About the studio</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <div>
-      <h3>SECTION ZERO INTERACTIVE</h3>
+      <h3>Section Zero Interactive</h3>
       <p>Section Zero Interactive is an independent game studio. The games on this site are its work, presented here as they stand.</p>
-      <p class="fine">© <span id="foot-year">2026</span> Section Zero Interactive. Set in Bungee, Archivo and Space Mono.</p>
+      <p class="fine">&copy; 2026 Section Zero Interactive.</p>
     </div>
     <div>
-      <h3>WORLDS</h3>
+      <h3>The Game</h3>
       <ul>
         <li><a href="projects/airportsim/">AirportSim</a></li>
+        <li><a href="development/">Roadmap</a></li>
       </ul>
     </div>
     <div>
-      <h3>THE HOUSE</h3>
+      <h3>The Studio</h3>
       <ul>
         <li><a href="studio.html">The Studio</a></li>
-        <li><a href="development/">Development</a></li>
-        <li><a href="engine-lab/">Engine Lab</a></li>
-        <li><a href="desktop.html">Studio Desktop</a></li>
-        <li><a href="index.html">Front Door</a></li>
+        <li><a href="index.html">Home</a></li>
       </ul>
     </div>
   </div>
 </footer>
 
-<script src="pulse.js?v=20261114"></script>
-<script src="site.js?v=20261114"></script>
 </body>
 </html>

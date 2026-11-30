@@ -3,321 +3,231 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AirportSim — The Airfield — Section Zero Interactive</title>
-<meta name="description" content="AirportSim is an airport sandbox with tycoon weight and god-game reach, where the airlines themselves are the other players. 4,531 real airports, 58 aircraft types, one long memory.">
+<title>AirportSim — Section Zero Interactive</title>
+<meta name="description" content="AirportSim is an airport management simulation from Section Zero Interactive: build and run an airport, and the airlines themselves are the other players. Version 7.0 'Latitude', Windows native, in development.">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Bungee&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css?v=20261114">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=20261130">
 </head>
-<body data-rain="airfield">
+<body>
 
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="../../index.html">
-      <img class="mark" src="../../favicon.svg" alt="" width="46" height="46">
+      <img class="mark" src="../../favicon.svg" alt="Section Zero Interactive" width="40" height="40">
       <span class="word">SECTION ZERO<small>INTERACTIVE</small></span>
     </a>
     <nav class="main-nav" aria-label="Main">
-      <a href="../../index.html">Front Door</a>
-      <a href="../../studio.html">The Studio</a>
+      <a href="../../index.html">Home</a>
       <a href="../airportsim/" aria-current="page">AirportSim</a>
-      <a href="../../development/">Development</a>
-      <a href="../../engine-lab/">Engine Lab</a>
-      <a href="../../desktop.html">Desktop</a>
-      <button class="saver-btn" type="button">★ After Dark</button>
+      <a href="../../studio.html">The Studio</a>
+      <a href="../../development/">Roadmap</a>
     </nav>
   </div>
 </header>
-<div class="ticker" aria-hidden="true"><div class="track">
-  <span>GATE ANNOUNCEMENT <b>★</b> NOWHERE ELSE DO THE AIRLINES PLAY BACK <b>★</b> 4,531 AIRPORTS <b>★</b> 58 AIRCRAFT TYPES <b>★</b> TEST COPY 7.0 'LATITUDE' — IN CLOSED TESTING <b>★</b></span>
-  <span>GATE ANNOUNCEMENT <b>★</b> NOWHERE ELSE DO THE AIRLINES PLAY BACK <b>★</b> 4,531 AIRPORTS <b>★</b> 58 AIRCRAFT TYPES <b>★</b> TEST COPY 7.0 'LATITUDE' — IN CLOSED TESTING <b>★</b></span>
-</div></div>
 
-<main class="wrap">
+<section class="hero">
+  <img class="hero-img" src="img/hero-detroit-day.jpg" alt="AirportSim in daylight — Detroit Metropolitan Wayne County Airport from above: runways, taxiways, the terminal with aircraft at the stands, and flights on approach">
+  <div class="wrap">
+    <p class="eyebrow">Section Zero Interactive</p>
+    <h1>AirportSim</h1>
+    <p class="sub">An airport management simulation. Build and run an airport — and the airlines are the other players.</p>
+    <div class="hero-badges">
+      <span class="badge solid">Version 7.0 &lsquo;Latitude&rsquo;</span>
+      <span class="badge">Windows native</span>
+      <span class="badge">In development</span>
+    </div>
+    <p class="hero-note">In closed testing. <strong>No public download yet</strong> — the finished game will be announced here when it is ready.</p>
+  </div>
+</section>
 
-  <section class="hero-world">
-    <div class="hw-top">
-      <p class="mono" style="font-weight:700;letter-spacing:.24em;color:var(--cobalt)">HALL 02 — THE AIRFIELD</p>
-      <h1>AirportSim</h1>
-      <p class="hw-sub">An airport sandbox with the heart of a tycoon game and the reach of a god game. Run the tower like a professional, run the books like a magnate, or reach in and move the weather — the field absorbs all of it and keeps its own honest score.</p>
-      <div class="fieldrow">
-        <span class="tag sun">VERSION 7.0 'LATITUDE' — CLOSED TEST COPY</span>
-        <span class="tag ink">IN CLOSED TESTING</span>
-        <span class="tag ink">HAND-ROLLED C ENGINE</span>
-        <span class="tag teal">WINDOWS NATIVE</span>
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About the game</p>
+        <hr class="rule">
+        <h2>Run the airport. Answer to the airlines.</h2>
+        <p class="lede">You take charge of a real airport — Detroit, Atlanta, or any of 4,531 real fields in the catalogue — and you keep it running. You set the fees, sign the contracts, schedule the stands, and answer for the delays. Aircraft arrive with somewhere to be. Passengers expect to get there. The weather does not ask permission.</p>
+        <p class="lede">The game is built to be played three ways at once. As a sandbox: poke the world and watch it stay truthful — ground a fleet on a whim, summon a storm, divert a stranger&rsquo;s flagship to your smallest gate. As a tycoon game: fees, contracts, incentives and the long game of route politics. As a tower: work arrivals and departures by hand, like a controller would. Depth is there for whoever wants it — and never forced on whoever doesn&rsquo;t.</p>
       </div>
-    </div>
-    <figure class="diagram">
-      <svg viewBox="0 0 1200 560" role="img" aria-label="Diagram of an AirportSim airfield: runway, taxiways, terminal with stands and jet bridges, cargo apron and tower">
-        <rect width="1200" height="560" fill="#2E7D46"/>
-        <g fill="#359251"><rect x="0" y="0" width="1200" height="46"/><rect x="0" y="118" width="1200" height="40"/><rect x="0" y="330" width="1200" height="48"/><rect x="0" y="470" width="1200" height="44"/></g>
-        <!-- runway -->
-        <rect x="90" y="52" width="1020" height="62" fill="#3C4148"/>
-        <g fill="#F5F2E6"><rect x="104" y="58" width="10" height="50"/><rect x="120" y="58" width="10" height="50"/><rect x="136" y="58" width="10" height="50"/><rect x="152" y="58" width="10" height="50"/></g>
-        <g fill="#F5F2E6" opacity=".85"><rect x="230" y="80" width="42" height="6"/><rect x="300" y="80" width="42" height="6"/><rect x="370" y="80" width="42" height="6"/><rect x="440" y="80" width="42" height="6"/><rect x="510" y="80" width="42" height="6"/><rect x="580" y="80" width="42" height="6"/><rect x="650" y="80" width="42" height="6"/><rect x="720" y="80" width="42" height="6"/><rect x="790" y="80" width="42" height="6"/><rect x="860" y="80" width="42" height="6"/></g>
-        <text x="196" y="94" font-family="Space Mono, monospace" font-size="24" fill="#F5F2E6" font-weight="700">09</text>
-        <!-- landing plane -->
-        <g transform="translate(520,58)"><path d="M0 12 L44 12 L58 20 L44 27 L0 27 L8 20 Z" fill="#EDEFF2"/><path d="M22 12 L30 2 L38 2 L36 12 Z" fill="#C8CDD4"/><path d="M22 27 L30 37 L38 37 L36 27 Z" fill="#C8CDD4"/><rect x="40" y="16" width="10" height="3" fill="#2456E6"/></g>
-        <!-- taxiway -->
-        <rect x="90" y="168" width="1020" height="30" fill="#4A4F57"/>
-        <rect x="90" y="181" width="1020" height="4" fill="#FFC61A"/>
-        <g fill="#4A4F57"><rect x="300" y="114" width="24" height="54"/><rect x="640" y="114" width="24" height="54"/><rect x="940" y="114" width="24" height="54"/><rect x="420" y="198" width="24" height="66"/><rect x="760" y="198" width="24" height="66"/></g>
-        <!-- apron + terminal -->
-        <rect x="180" y="264" width="840" height="150" fill="#9AA0A8"/>
-        <rect x="330" y="330" width="420" height="66" fill="#5B6068"/>
-        <rect x="330" y="330" width="420" height="12" fill="#EE3A24"/>
-        <text x="540" y="370" font-family="Space Mono, monospace" font-size="17" fill="#FFF6DE" text-anchor="middle" font-weight="700">TERMINAL</text>
-        <!-- stands with planes + jet bridges -->
-        <g>
-          <g transform="translate(392,278)"><path d="M0 14 L40 14 L52 21 L40 27 L0 27 L7 21 Z" fill="#EDEFF2"/><path d="M20 14 L27 5 L34 5 L32 14Z" fill="#B9BEC7"/><path d="M20 27 L27 36 L34 36 L32 27Z" fill="#B9BEC7"/></g>
-          <rect x="428" y="318" width="7" height="16" fill="#FFC61A" transform="rotate(24 428 318)"/>
-          <g transform="translate(520,278)"><path d="M0 14 L40 14 L52 21 L40 27 L0 27 L7 21 Z" fill="#EDEFF2"/><path d="M20 14 L27 5 L34 5 L32 14Z" fill="#B9BEC7"/><path d="M20 27 L27 36 L34 36 L32 27Z" fill="#B9BEC7"/></g>
-          <rect x="556" y="318" width="7" height="16" fill="#FFC61A" transform="rotate(24 556 318)"/>
-          <g transform="translate(648,278)"><path d="M0 14 L40 14 L52 21 L40 27 L0 27 L7 21 Z" fill="#EDEFF2"/><path d="M20 14 L27 5 L34 5 L32 14Z" fill="#B9BEC7"/><path d="M20 27 L27 36 L34 36 L32 27Z" fill="#B9BEC7"/></g>
-          <rect x="684" y="318" width="7" height="16" fill="#FFC61A" transform="rotate(24 684 318)"/>
-        </g>
-        <!-- cargo apron -->
-        <rect x="880" y="286" width="180" height="104" fill="#8A9098"/>
-        <g transform="translate(916,318) scale(1.25)"><path d="M0 14 L40 14 L52 21 L40 27 L0 27 L7 21 Z" fill="#D8B25C"/><path d="M20 14 L27 5 L34 5 L32 14Z" fill="#B8933F"/><path d="M20 27 L27 36 L34 36 L32 27Z" fill="#B8933F"/></g>
-        <text x="970" y="308" font-family="Space Mono, monospace" font-size="14" fill="#1D2440" text-anchor="middle" font-weight="700">CARGO</text>
-        <!-- tower -->
-        <circle cx="150" cy="330" r="10" fill="#FFC61A" stroke="#1D2440" stroke-width="3"/>
-        <rect x="146" y="338" width="8" height="34" fill="#5B6068"/>
-        <!-- service road -->
-        <path d="M0 440 H1200" stroke="#C9C2A8" stroke-width="10" stroke-dasharray="26 18"/>
-        <!-- callout badges -->
-        <g font-family="Bungee, sans-serif" font-size="17" text-anchor="middle">
-          <circle cx="1010" cy="83" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="1010" y="90" fill="#fff">1</text>
-          <circle cx="1060" cy="183" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="1060" y="190" fill="#fff">2</text>
-          <circle cx="470" cy="290" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="470" y="297" fill="#fff">3</text>
-          <circle cx="600" cy="330" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="600" y="337" fill="#fff">4</text>
-          <circle cx="1010" cy="360" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="1010" y="367" fill="#fff">5</text>
-          <circle cx="150" cy="300" r="15" fill="#EE3A24" stroke="#FFF6DE" stroke-width="3"/><text x="150" y="307" fill="#fff">6</text>
-        </g>
-      </svg>
-      <figcaption>THE FIELD, READ AS A GAME BOARD — EVERY MARKED FEATURE IS A DECISION YOU GET TO MAKE.</figcaption>
-    </figure>
-  </section>
-
-  <section class="act">
-    <div class="grid two">
-      <div class="card"><h3><span class="tag red">1</span> The runway</h3><p>Where reputations touch down. Scheduling, spacing and the nerve to divert a flight just because you can — the strip absorbs your judgement and grades it in delays, diversions and very pointed silences from the airlines.</p></div>
-      <div class="card"><h3><span class="tag red">2</span> The taxiways</h3><p>The airport's patience, painted in yellow. Route aircraft well and the whole field breathes; bottle them up and you will watch a rush hour invent itself out of your own shortcuts.</p></div>
-      <div class="card"><h3><span class="tag red">3</span> The stands</h3><p>Every parking spot is measured geometry, not decoration. In the great stand repair, 2,252 of them across 26 layouts were picked up and set down again so no parked giant rests its nose against a wall — and a placement law now refuses any spot where a fuselage would touch a building.</p></div>
-      <div class="card"><h3><span class="tag red">4</span> The jet bridges</h3><p>The handshake between terminal and aircraft. They were always simulated; now they are drawn boldly enough that you can watch the handshake land — or spot the gate where it didn't.</p></div>
-      <div class="card"><h3><span class="tag red">5</span> The cargo apron</h3><p>Freight used to haunt the edges of the schedule. Contracts now arrive for freighters in their own right, and the heavy metal parks where heavy metal belongs. A correction is in testing to make the shipper and freight names on the board fictional throughout — no real-world brands.</p></div>
-      <div class="card"><h3><span class="tag red">6</span> The tower</h3><p>Your chair, should you want it. Work the field by hand like a controller, or climb upstairs to the money and the strategy while the airport runs itself underneath you.</p></div>
-    </div>
-  </section>
-
-  <section class="act" aria-labelledby="players-h">
-    <div class="act-head">
-      <span class="kicker">THE SIGNATURE</span>
-      <h2 id="players-h">The airlines are the other players</h2>
-    </div>
-    <p class="lede">In most management games the customers are weather — they blow in, they blow out. AirportSim is being built so the airlines are opponents and partners with memories. Each one keeps a private ledger of its life at your airport, and acts on it.</p>
-    <div class="grid three chars">
-      <div class="card">
-        <p class="face" aria-hidden="true">🛬</p>
-        <h3>The Regular</h3>
-        <p>It has flown your field for years and its ledger is thick with small kindnesses and small slights. Treat it steadily and it bases aircraft with you, grows routes, and forgives the occasional storm. Its loyalty is earned arithmetic, not a script.</p>
-      </div>
-      <div class="card">
-        <p class="face" aria-hidden="true">💼</p>
-        <h3>The Prize</h3>
-        <p>A rival airport across the region is courting this one with fee waivers and promises. You will see the courtship happen. Match it, beat it, or watch the press release go out with somebody else's runway in the photograph.</p>
-      </div>
-      <div class="card">
-        <p class="face" aria-hidden="true">🧳</p>
-        <h3>The Defector</h3>
-        <p>Every delay you caused, every promise that quietly expired — it remembers all of it, added up. One season it simply stops renewing. And when it goes, it can tell you exactly why, in a single plain sentence. So can every airline, about every decision it makes.</p>
-      </div>
-    </div>
-    <blockquote class="pull">A decision the game cannot explain in one plain sentence does not ship. That is the house law the whole design answers to.</blockquote>
-  </section>
-
-  <section class="act" aria-labelledby="ways-h">
-    <div class="act-head">
-      <span class="kicker">ONE WORLD, THREE CHAIRS</span>
-      <h2 id="ways-h">Sit wherever the mood takes you</h2>
-    </div>
-    <div class="grid three">
-      <div class="card"><h3>The Sandbox</h3><p>Poke the world and watch it stay truthful. Ground a fleet on a whim, summon the storm, divert a stranger's flagship to your smallest gate — the simulation's job is to absorb your mischief coherently.</p></div>
-      <div class="card"><h3>The Tycoon</h3><p>Fees, contracts, incentives and the long game of route politics. Set the money right and the airport runs itself while you negotiate like a minister and count like a miser.</p></div>
-      <div class="card"><h3>The Tower</h3><p>Full realism is available for the asking: work arrivals and departures as a controller would, or ride along as a pilot. Depth is there for whoever wants it — and never forced on whoever doesn't.</p></div>
-    </div>
-  </section>
-
-  <section class="act" aria-labelledby="chronicle-h">
-    <div class="dark">
-      <p class="mono" style="letter-spacing:.22em;font-weight:700">THE AIRPORT REMEMBERS</p>
-      <h2 id="chronicle-h">A chronicle, kept whether you read it or not</h2>
-      <p>The field writes its own diary: the diversions, the emergencies handled well, the contract that got away, the morning everything worked. The chronicle is more than a story to read back — it is the memory the airlines negotiate against, and a record, kept in ink, of what kind of airport yours has been.</p>
-    </div>
-  </section>
-
-  <section class="act" aria-labelledby="frames-h">
-    <div class="act-head">
-      <span class="kicker">FROM THE CAMERA</span>
-      <h2 id="frames-h">The field, as photographed this season</h2>
-    </div>
-    <div class="grid two">
-      <figure class="shot"><img src="img/field-day.jpg" alt="AirportSim in daylight, the whole airfield from directly above: crossing runways, the taxiway web, a small terminal and one jet taxiing out" loading="lazy"><figcaption>DAY SHIFT — THE WHOLE FIELD FROM ABOVE, ONE JET TAXIING OUT.</figcaption></figure>
-      <figure class="shot"><img src="img/field-night.jpg" alt="AirportSim at night, the field lit and quiet under a dark sky" loading="lazy"><figcaption>NIGHT SHIFT — THE SAME FIELD, RUNNING ON LAMPLIGHT AND SCHEDULES.</figcaption></figure>
-      <figure class="shot"><img src="img/field-detroit-detail.jpg" alt="Close view of Detroit stands in AirportSim, aircraft parked with clear space around them" loading="lazy"><figcaption>DETROIT, UP CLOSE — STANDS WITH ROOM TO BREATHE AFTER THE GREAT REPAIR.</figcaption></figure>
-      <figure class="shot"><img src="img/field-liveries.jpg" alt="A gallery of airliner liveries in AirportSim, the roster's colours side by side" loading="lazy"><figcaption>THE ROSTER DRESSED — 58 TYPES WEARING THEIR AIRLINES' COLOURS.</figcaption></figure>
-      <figure class="shot"><img src="img/field-freighter-a40.jpg" alt="A 777 freighter parked at Detroit stand A40 in AirportSim with clear space at its nose" loading="lazy"><figcaption>THE LONGEST NOSE IN THE FLEET AT STAND A40 — CLEAR OF THE WALL, AS THE LAW NOW REQUIRES.</figcaption></figure>
-      <figure class="shot"><img src="img/field-atlanta.jpg" alt="Aerial view of Atlanta in AirportSim with traffic moving on the taxiways" loading="lazy"><figcaption>ATLANTA — ONE OF 4,531 REAL FIELDS IN THE CATALOGUE.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="act" id="toy" aria-labelledby="toy-h">
-    <div class="act-head">
-      <span class="kicker">PLEASE TOUCH</span>
-      <h2 id="toy-h">Talk her down</h2>
-    </div>
-    <div class="toy">
-      <canvas id="strip" width="880" height="360">Your browser skipped the canvas, so picture it: a blue sky, a grey runway, and a jet on final approach waiting for your nerve.</canvas>
-      <div class="toy-bar">
-        <button class="btn" id="toy-go" type="button">Send her in</button>
-        <span class="readout" id="toy-read">RUNWAY 09 IN SIGHT. PRESS THE BUTTON WHEN READY.</span>
+      <div class="facts">
+        <div class="fact">
+          <div class="v">4,531</div>
+          <div class="k">Real airports in the catalogue</div>
+        </div>
+        <div class="fact">
+          <div class="v">65</div>
+          <div class="k">Aircraft types, from airliners to helicopters</div>
+        </div>
+        <div class="fact">
+          <div class="v">12</div>
+          <div class="k">Airlines at a large airport, each with its own ledger</div>
+        </div>
+        <div class="fact">
+          <div class="v">7.0</div>
+          <div class="k">Version &lsquo;Latitude&rsquo; — Windows native</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="act" aria-labelledby="notes-h">
-    <div class="act-head">
-      <span class="kicker">FIELD NOTES</span>
-      <h2 id="notes-h">More pages from this hall</h2>
-    </div>
-    <div class="grid three">
-      <div class="card"><h3>The Road</h3><p>What stands between this test copy and the finished article, item by item.</p><p><a class="btn white" href="roadmap.html">Walk the road</a></p></div>
-      <div class="card"><h3>Systems at Play</h3><p>Contracts, cargo, the chronicle and the placement law, explained as gameplay.</p><p><a class="btn white" href="systems.html">See the systems</a></p></div>
-      <div class="card"><h3>The Engine Room</h3><p>A hand-rolled C engine on its SDL3 foundation, with the ground now baked into chunks for speed.</p><p><a class="btn white" href="engine.html">Visit the engine room</a></p></div>
-      <div class="card"><h3>The Mathematics</h3><p>Deterministic worlds, measured geometry, and arithmetic that keeps its promises.</p><p><a class="btn white" href="mathematics.html">Check the sums</a></p></div>
-      <div class="card"><h3>Testing</h3><p>Four test lanes and a camera that never blinks kindly.</p><p><a class="btn white" href="testing.html">See the testing</a></p></div>
-      <div class="card"><h3>Versions</h3><p>Where 7.0 'Latitude' stands, and what the road to the finished game is called.</p><p><a class="btn white" href="versions.html">Read the ledger</a></p></div>
+  <section class="section section-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow on-dark">The airlines</p>
+        <hr class="rule">
+        <h2>The airlines are the other players</h2>
+        <p class="lede">Every airline keeps a ledger of its life at your airport — every delay you caused, every promise that quietly expired — and acts on it. The airlines react only to what the airport actually did. They are customers and partners, never rivals for the airport itself.</p>
+      </div>
+      <div class="grid three">
+        <div class="card on-dark">
+          <span class="num">BOOKING</span>
+          <h3>One booking law</h3>
+          <p>How full a flight is comes from one deterministic law — demand, fare, season, reputation, codeshare feed and competition — not a dice roll. The same airport, the same day, books the same load, every time.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">CONTRACTS</span>
+          <h3>Terms, in writing</h3>
+          <p>Every contract carries terms: duration, gate tenure, a minimum revenue guarantee, an early-exit penalty, and renewal at term end. A happy airline renews. An unhappy one walks away — and can tell you exactly why.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">NEGOTIATION</span>
+          <h3>Offers on the board</h3>
+          <p>Offers persist, expire after thirty days, and can be signed, countered or declined. A counter asks for higher fees — and the answer comes from leverage the player can see: hub status, exclusive gates, a large contract, a rival&rsquo;s offer.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">SATISFACTION</span>
+          <h3>Slow, and sticky</h3>
+          <p>Happiness moves once a day, driven by on-time performance, delays, fees and staffing. One bad day moves it a few points. It takes weeks of bad running to lose an airline — and months of good running to win one back.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">PARTNERSHIPS</span>
+          <h3>Interlining &amp; codeshare</h3>
+          <p>Airlines interline and codeshare with each other, feeding passengers onto each other&rsquo;s flights. Bags are checked through on protected connections, and a missed connection rebooks free when it is protected.</p>
+        </div>
+        <div class="card on-dark">
+          <span class="num">KINDS</span>
+          <h3>Different airlines, different wants</h3>
+          <p>Low-cost and regional carriers want fast turns and fair fees. Legacy and long-haul carriers want hub connections and premium gates. Cargo wants shed capacity and fast customs. Charters want fast turns and fair fees. Each kind is judged on what it actually asked for.</p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Beyond the scheduled airlines</p>
+        <hr class="rule">
+        <h2>Military, charters, helicopters</h2>
+        <p class="lede">The field is not only scheduled airliners. Military flights arrive by country — American, Russian, Chinese, German and British aircraft, on their own timetable. Charters prefer the remote stands, turn in twenty minutes, and their passengers skip the security queue. And helicopters — four types — fly short hops alongside the airliners, with a rotor disc drawn on the sprite.</p>
+      </div>
+      <div class="grid three">
+        <div class="card">
+          <span class="num">MILITARY</span>
+          <h3>Flights by country</h3>
+          <p>Military transports — C-5M, C-17, C-130J, Il-76, An-124, Y-20 and A400M — fly under their own callsigns: RCH for the United States, RFF for Russia, PLF for China, GAF for Germany, RRR for Britain. About two a day at a large airport.</p>
+        </div>
+        <div class="card">
+          <span class="num">CHARTERS</span>
+          <h3>Remote stands, fast turns</h3>
+          <p>Charter flights park at the remote stands by the fixed-base operator, turn in twenty minutes, and their passengers — travelling under private rules, not scheduled-airline rules — skip the security queue.</p>
+        </div>
+        <div class="card">
+          <span class="num">HELICOPTERS</span>
+          <h3>Short hops, in the traffic</h3>
+          <p>Airbus H145, Bell 407, Sikorsky S-76 and Leonardo AW139 fly short hops — about five percent of unscheduled traffic — under the night curfew, like general aviation. Helipads and hover-taxi come later; for now they use runways and stands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The living world</p>
+        <hr class="rule">
+        <h2>A field that moves, and remembers</h2>
+        <p class="lede">The airport is a living place. Jet bridges extend and retract as aircraft park and leave. Fuel hoses connect. Stairs roll up at remote stands. Terminal windows glow warm amber at night, and streetlights pool light along the kerb. Rain falls in layers, cloud drifts low, and the tower flies a flag that turns with the wind. And the field keeps a chronicle — the diversions, the emergencies handled well, the contract that got away — a record, kept in ink, of what kind of airport yours has been.</p>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Diesel Engine 1.0</h3>
+          <p>AirportSim runs on the studio&rsquo;s own engine, Diesel Engine 1.0 — hand-rolled in C, on SDL3. The world is simulated separately from the machinery that draws it, so whole airports can be run headlessly, thousands of times, by tests that never open a window. Aircraft draw from a sprite atlas, one sprite per airline with the airline&rsquo;s text baked in.</p>
+        </div>
+        <div class="card">
+          <h3>Measured, not guessed</h3>
+          <p>Every number in the game is measured or derived, and every verdict is proved against a closed baseline. The full test suite, the interface test and the static analysis run on the real game, on the real machine — and a test that was not run is not a passing test.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">From the game</p>
+        <hr class="rule">
+        <h2>The field, as it stands</h2>
+        <p class="lede">Captures from the 7.0 &lsquo;Latitude&rsquo; build, running on Windows.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="img/shot-military-final.jpg" alt="A C-17 Globemaster, flight RRR67, on final approach to runway 04L at Detroit in AirportSim" loading="lazy">
+          <figcaption><strong>Military, on final.</strong> A C-17 Globemaster — one of the military flights that now fly by country — on final approach at Detroit.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/shot-airline-detail.jpg" alt="The airline detail for Verro Airways in AirportSim, showing its interline count, fleet, and finances" loading="lazy">
+          <figcaption><strong>The airline, in detail.</strong> Verro Airways — its fleet, its finances, and the interline partnerships it holds at your airport.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/shot-helicopter-final.jpg" alt="A Sikorsky S-76 helicopter, flight N776TY, on short final over the airport in AirportSim" loading="lazy">
+          <figcaption><strong>Helicopters, in the traffic.</strong> An S-76 on short final — helicopters now fly short hops alongside the airliners.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="callout">
+        <p class="eyebrow">Current status</p>
+        <h3>Stage 3 (Airlines) complete. Stage 4 (Passengers) in progress.</h3>
+        <p>AirportSim 7.0 &lsquo;Latitude&rsquo; is in closed testing on Windows. The airlines stage is finished. Passengers are being built now — satisfaction, amenities, security, baggage, passenger types, complaints, boarding, immigration and health. After that come operations, staff and roles, money, the airport build, weather and the world, emergencies, sound, the player experience, polish, a playtest, multiplayer, and the first public release.</p>
+        <p><a class="btn dark" href="../../development/">See the full roadmap</a></p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
     <div>
-      <h3>SECTION ZERO INTERACTIVE</h3>
+      <h3>Section Zero Interactive</h3>
       <p>Section Zero Interactive is an independent game studio. The games on this site are its work, presented here as they stand.</p>
-      <p class="fine">© <span id="foot-year">2026</span> Section Zero Interactive. Set in Bungee, Archivo and Space Mono.</p>
+      <p class="fine">&copy; 2026 Section Zero Interactive.</p>
     </div>
     <div>
-      <h3>WORLDS</h3>
+      <h3>The Game</h3>
       <ul>
         <li><a href="../airportsim/">AirportSim</a></li>
+        <li><a href="../../development/">Roadmap</a></li>
       </ul>
     </div>
     <div>
-      <h3>THE HOUSE</h3>
+      <h3>The Studio</h3>
       <ul>
         <li><a href="../../studio.html">The Studio</a></li>
-        <li><a href="../../development/">Development</a></li>
-        <li><a href="../../engine-lab/">Engine Lab</a></li>
-        <li><a href="../../desktop.html">Studio Desktop</a></li>
-        <li><a href="../../index.html">Front Door</a></li>
+        <li><a href="../../index.html">Home</a></li>
       </ul>
     </div>
   </div>
 </footer>
 
-<script>
-/* The Landing Strip — a pocket airfield. One button, one approach. */
-(function () {
-  var cv = document.getElementById("strip"), ctx = cv.getContext("2d");
-  var read = document.getElementById("toy-read"), btn = document.getElementById("toy-go");
-  var W = cv.width, H = cv.height, RWY = H - 64;
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var anim = null, touchdown = 0;
-
-  function plane(x, y, s) {
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-    ctx.fillStyle = "#F4F6F8";
-    ctx.beginPath();
-    ctx.moveTo(-46, 0); ctx.quadraticCurveTo(-48, -9, -34, -10);
-    ctx.lineTo(18, -10); ctx.quadraticCurveTo(44, -9, 50, -1);
-    ctx.quadraticCurveTo(44, 5, 20, 6); ctx.lineTo(-30, 6);
-    ctx.quadraticCurveTo(-44, 5, -46, 0); ctx.fill();
-    ctx.fillStyle = "#D8DDE3";
-    ctx.beginPath(); ctx.moveTo(-40, -9); ctx.lineTo(-52, -24); ctx.lineTo(-42, -25); ctx.lineTo(-28, -10); ctx.fill();
-    ctx.beginPath(); ctx.moveTo(-2, 4); ctx.lineTo(-14, 20); ctx.lineTo(-4, 21); ctx.lineTo(10, 5); ctx.fill();
-    ctx.fillStyle = "#2456E6"; ctx.fillRect(28, -7, 14, 4);
-    ctx.fillStyle = "#EE3A24"; ctx.fillRect(-46, -3, 8, 3);
-    ctx.restore();
-  }
-  function scene(px, py, ps, puff) {
-    var sky = ctx.createLinearGradient(0, 0, 0, RWY);
-    sky.addColorStop(0, "#5FB2E8"); sky.addColorStop(1, "#BFE6FA");
-    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, RWY);
-    ctx.fillStyle = "#F6C453"; ctx.beginPath(); ctx.arc(W - 90, 52, 24, 0, 7); ctx.fill();
-    ctx.fillStyle = "#2E7D46"; ctx.fillRect(0, RWY, W, H - RWY);
-    ctx.fillStyle = "#3C4148"; ctx.fillRect(0, RWY - 14, W, 34);
-    ctx.fillStyle = "#F5F2E6";
-    for (var x = 26; x < W - 40; x += 62) ctx.fillRect(x, RWY + 1, 34, 5);
-    ctx.font = "700 22px 'Space Mono', monospace"; ctx.fillText("09", 30, RWY - 22);
-    ctx.fillStyle = "#5B6068"; ctx.fillRect(W - 210, RWY - 74, 70, 60);
-    ctx.fillStyle = "#EE3A24"; ctx.fillRect(W - 210, RWY - 74, 70, 9);
-    ctx.fillStyle = "#5B6068"; ctx.fillRect(W - 128, RWY - 96, 10, 82);
-    ctx.fillStyle = "#FFC61A"; ctx.beginPath(); ctx.arc(W - 123, RWY - 100, 9, 0, 7); ctx.fill();
-    if (puff > 0) {
-      ctx.fillStyle = "rgba(255,255,255,.75)";
-      for (var i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(px - 20 - i * 9, RWY - 16 - (i % 3) * 4, 6 + i * 1.6, 0, 7); ctx.fill(); }
-    }
-    if (px !== null) plane(px, py, ps);
-  }
-  function verdict(d) {
-    if (d < 150) return "SHORT AND FIRM — THE PASSENGERS FELT THAT ONE. THE AIRLINE'S LEDGER NOTICES.";
-    if (d < 330) return "GREASED IT. " + d + " M PAST THE NUMBERS — THE TOWER SENDS ITS COMPLIMENTS.";
-    if (d < 520) return "SAFELY DOWN, " + d + " M IN. A LONG ROLLOUT AND A LONGER TAXI BACK.";
-    return d + " M — YOU USED EVERY METRE THE TAXPAYERS BOUGHT. DOWN IS DOWN.";
-  }
-  function fly() {
-    if (anim) return;
-    touchdown = 120 + Math.round(Math.random() * 460);
-    if (reduced) { scene(120 + touchdown, RWY - 24, 1, 0); read.textContent = "ON THE GROUND (REDUCED-MOTION EDITION): " + verdict(touchdown); return; }
-    var t0 = performance.now(), DUR = 4300;
-    btn.disabled = true; read.textContent = "ON FINAL. GEAR DOWN, FLAPS SET, FINGERS CROSSED.";
-    function step(now) {
-      var t = Math.min(1, (now - t0) / DUR);
-      var touchT = 0.62, x, y, puff = 0;
-      if (t < touchT) {
-        var k = t / touchT, ease = k * k * (3 - 2 * k);
-        x = 60 + (120 + touchdown - 60) * ease;
-        y = 40 + (RWY - 24 - 40) * ease + Math.sin(k * Math.PI) * -8;
-      } else {
-        var r = (t - touchT) / (1 - touchT), dec = 1 - Math.pow(1 - r, 2.2);
-        x = 120 + touchdown + (W - 260 - (120 + touchdown)) * dec;
-        y = RWY - 24; puff = r < 0.24 ? 1 : 0;
-        if (r > 0.05 && r < 0.3) read.textContent = "TOUCHDOWN… ROLLOUT…";
-      }
-      scene(x, y, 1, puff);
-      if (t < 1) { anim = requestAnimationFrame(step); }
-      else { anim = null; btn.disabled = false; read.textContent = verdict(touchdown); }
-    }
-    anim = requestAnimationFrame(step);
-  }
-  btn.addEventListener("click", fly);
-  /* Idle pose: hold her on final approach, gear down, waiting for the word. */
-  (function idle() {
-    var k = 0.45, ease = k * k * (3 - 2 * k);
-    var x = 60 + (120 + 300 - 60) * ease;
-    var y = 40 + (RWY - 24 - 40) * ease + Math.sin(k * Math.PI) * -8;
-    scene(x, y, 1, 0);
-  })();
-  read.textContent = "RUNWAY 09 IN SIGHT. PRESS THE BUTTON WHEN READY.";
-})();
-</script>
-<script src="../../site.js?v=20261114"></script>
 </body>
 </html>
