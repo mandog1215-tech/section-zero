@@ -308,3 +308,103 @@ figure.wide figcaption strong{color:var(--ink);font-weight:600}
 .cards .card-link h3{color:var(--ink)}
 .cards .card-link:hover h3{color:var(--gold)}
 .cards .card-link .go{color:var(--gold);font-weight:600;font-size:.95rem;margin:12px 0 0}
+
+/* ============================================================
+   DECEMBER 2026 REFRESH — official-site polish
+   WorldForge joins as the lead game. Same charcoal + aged-gold
+   identity, tightened hierarchy, flagship game pages.
+   ============================================================ */
+
+::selection{background:var(--gold);color:var(--charcoal)}
+h1,h2,h3{text-wrap:balance}
+p,figcaption{text-wrap:pretty}
+
+/* header: quiet shadow, current page marked with a gold rule */
+.site-head{box-shadow:0 10px 30px rgba(10,10,12,.18)}
+nav.main-nav a{position:relative}
+nav.main-nav a[aria-current="page"]::after{
+  content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--gold);
+}
+
+/* hero: deeper, calmer, more room to breathe */
+.hero .wrap{padding-top:112px;padding-bottom:76px}
+.hero .sub{max-width:56ch}
+.hero-actions{margin-top:6px}
+.hero-note{max-width:62ch;line-height:1.55}
+
+/* section rhythm */
+.section{padding:84px 0}
+.section.tight{padding:60px 0}
+.section-head{margin-bottom:40px}
+.eyebrow{letter-spacing:.18em}
+
+/* flagship game cards (home) */
+.game-cards{display:grid;grid-template-columns:1.25fr 1fr;gap:24px}
+@media(max-width:900px){.game-cards{grid-template-columns:1fr}}
+.game-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;
+  transition:border-color .15s,transform .15s;
+}
+.game-card:hover{border-color:var(--gold);text-decoration:none;transform:translateY(-2px)}
+.game-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--charcoal)}
+.game-card .thumb img{width:100%;height:100%;object-fit:cover}
+.game-card .body{padding:26px 28px 28px}
+.game-card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:4px 11px;margin-bottom:12px;
+}
+.game-card .tag.solid{background:var(--gold);color:var(--charcoal)}
+.game-card h3{font-size:1.55rem;margin-bottom:.3em}
+.game-card p{color:var(--muted)}
+.game-card .go{color:var(--gold);font-weight:700;margin:14px 0 0}
+
+/* dark feature band with image */
+.band{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media(max-width:900px){.band{grid-template-columns:1fr;gap:26px}}
+.band figure{margin:0}
+.band figure img{width:100%;border:1px solid var(--line-dark);border-radius:var(--radius);aspect-ratio:16/10;object-fit:cover}
+.band figure figcaption{font-size:.86rem;color:var(--muted-dark);margin-top:10px;line-height:1.5}
+.band figure figcaption strong{color:var(--white);font-weight:600}
+
+/* worldforge gallery keeps the game's true 16:10 frame */
+.gallery.frames figure.shot img{aspect-ratio:16/10}
+.capture-note{font-size:.86rem;color:var(--muted);margin-top:18px}
+
+/* feature list with gold ticks */
+.ticks{list-style:none;margin:18px 0 0;padding:0}
+.ticks li{position:relative;padding-left:26px;margin:10px 0;color:var(--muted)}
+.ticks li strong{color:var(--ink);font-weight:600}
+.ticks li::before{content:"";position:absolute;left:2px;top:.52em;width:9px;height:9px;background:var(--gold);border-radius:2px}
+.section-dark .ticks li{color:#D8D8DC}
+.section-dark .ticks li strong{color:var(--white)}
+
+/* status line with lead pill */
+.status-line{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
+.pill.lead{background:var(--gold);color:var(--charcoal)}
+
+/* footer: games column heading stays consistent */
+.site-foot .wrap{grid-template-columns:2fr 1fr 1fr 1fr}
+@media(max-width:900px){.site-foot .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.site-foot .wrap{grid-template-columns:1fr}}
+
+/* mobile tightening */
+@media(max-width:640px){
+  .section{padding:56px 0}
+  .section.tight{padding:44px 0}
+  .hero .wrap{padding-top:72px;padding-bottom:52px}
+  .hero.slim .wrap{padding-top:52px;padding-bottom:40px}
+  .site-head .wrap{gap:6px 14px}
+  nav.main-nav{margin-left:0}
+  nav.main-nav a{padding:7px 9px;font-size:.9rem}
+  .card{padding:22px}
+  .game-card .body{padding:22px}
+  .callout{padding:20px 22px}
+}
+
+/* hero refinement: stronger top shade for eyebrow contrast */
+.hero::after{background:linear-gradient(180deg,rgba(10,10,12,.45) 0%,rgba(10,10,12,.38) 34%,rgba(10,10,12,.62) 68%,rgba(10,10,12,.95) 100%)}
+.hero img.hero-img{object-position:center 38%}
+/* four-frame gallery reads as a balanced 2x2 */
+.gallery.frames{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.gallery.frames{grid-template-columns:1fr}}

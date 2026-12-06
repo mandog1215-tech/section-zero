@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Studio — Section Zero Interactive</title>
-<meta name="description" content="Section Zero Interactive is an independent game studio. AirportSim is its game: an airport management simulation, built and tested in-house.">
+<meta name="description" content="Section Zero Interactive is an independent game studio. WorldForge, its lead game, is a living world simulation; AirportSim is an airport management simulation where the airlines are the other players. Both built and tested in-house.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261130">
+<link rel="stylesheet" href="style.css?v=20261206">
 </head>
 <body>
 
@@ -23,6 +23,7 @@
     </a>
     <nav class="main-nav" aria-label="Main">
       <a href="index.html">Home</a>
+      <a href="projects/worldforge/">WorldForge</a>
       <a href="projects/airportsim/">AirportSim</a>
       <a href="studio.html" aria-current="page">The Studio</a>
       <a href="development/">Roadmap</a>
@@ -37,7 +38,7 @@
         <p class="eyebrow">Section Zero Interactive</p>
         <hr class="rule">
         <h1>The Studio</h1>
-        <p class="lede">An independent game studio. One game, built and tested in-house — and presented here as it stands.</p>
+        <p class="lede">An independent game studio building simulations with memory — worlds and airports that keep their own honest score, presented here as they stand.</p>
       </div>
       <div class="grid three">
         <div class="card">
@@ -46,9 +47,10 @@
           <p>Section Zero Interactive is an independent game studio. It owns its games outright and builds them in-house — design, code, testing and art, all under one roof.</p>
         </div>
         <div class="card">
-          <span class="num">THE GAME</span>
-          <h3>AirportSim</h3>
-          <p>An airport management simulation where the airlines themselves are the other players. Version 7.0 &lsquo;Latitude&rsquo; is in closed testing; the finished game will follow when it is ready.</p>
+          <span class="num">THE LEAD GAME</span>
+          <h3>WorldForge</h3>
+          <p>A living world simulation: procedural continents, a self-running ecology, and civilizations that rise, war, and write their history down. WorldForge is the studio&rsquo;s main focus.</p>
+          <p><a href="projects/worldforge/">About WorldForge &rarr;</a></p>
         </div>
         <div class="card">
           <span class="num">THE STANDARD</span>
@@ -66,24 +68,24 @@
         <hr class="rule">
         <h2>One line, and it does not bend</h2>
       </div>
-      <blockquote class="pull">An independent studio, one game, and a standard that does not bend.</blockquote>
-      <p class="lede">Every number in the game is measured or derived, and every verdict is proved against a closed baseline. The full test suite, the interface test and the static analysis run on the real game, on the real machine. A test that was not run is not a passing test. A decision the game cannot explain in one plain sentence does not ship.</p>
+      <blockquote class="pull">An independent studio, games with memory, and a standard that does not bend.</blockquote>
+      <p class="lede">Every number in our games is measured or derived, and every verdict is proved against a closed baseline. The full test suite, the interface test and the static analysis run on the real game, on the real machine. A test that was not run is not a passing test. A decision a game cannot explain in one plain sentence does not ship.</p>
       <div class="facts">
         <div class="fact">
+          <div class="v">1,283</div>
+          <div class="k">WorldForge checks passing, both platforms</div>
+        </div>
+        <div class="fact">
+          <div class="v">30,000</div>
+          <div class="k">Days of WorldForge history proved byte-identical</div>
+        </div>
+        <div class="fact">
           <div class="v">4,531</div>
-          <div class="k">Real airports in the catalogue</div>
+          <div class="k">Real airports in the AirportSim catalogue</div>
         </div>
         <div class="fact">
-          <div class="v">65</div>
-          <div class="k">Aircraft types on the roster</div>
-        </div>
-        <div class="fact">
-          <div class="v">Stage 3</div>
-          <div class="k">Airlines complete — Passengers in progress</div>
-        </div>
-        <div class="fact">
-          <div class="v">7.0</div>
-          <div class="k">Version &lsquo;Latitude&rsquo; — Windows native</div>
+          <div class="v">Stage 5</div>
+          <div class="k">AirportSim Operations — maintenance and fuel in the game</div>
         </div>
       </div>
     </div>
@@ -91,17 +93,35 @@
 
   <section class="section">
     <div class="wrap">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">The game</p>
-          <hr class="rule">
-          <h2>AirportSim</h2>
-          <p class="lede">Build and run an airport. The airlines are the other players.</p>
-        </div>
-        <div>
-          <p>An airport management simulation: run the tower like a professional, run the books like a magnate, or reach in and move the weather — the field absorbs all of it and keeps its own honest score. Version 7.0 &lsquo;Latitude&rsquo; is in closed testing on Windows. More games will join this site as they finish.</p>
-          <p><a class="btn dark" href="projects/airportsim/">About AirportSim</a> <a class="btn outline" href="development/">The roadmap</a></p>
-        </div>
+      <div class="section-head">
+        <p class="eyebrow">The games</p>
+        <hr class="rule">
+        <h2>What the studio is building</h2>
+      </div>
+      <div class="game-cards">
+        <a class="game-card" href="projects/worldforge/">
+          <div class="thumb"><img src="projects/worldforge/img/hero-world.jpg" alt="WorldForge — a living continent with forests, rivers, herds and villages" loading="lazy"></div>
+          <div class="body">
+            <span class="tag solid">Lead game — in development</span>
+            <h3>WorldForge</h3>
+            <p>A living world in a box: generate a continent, seed it with life, watch ecosystems and civilizations rise and fall — then reach in with god powers and change everything. The world remembers all of it.</p>
+            <p class="go">Explore WorldForge &rarr;</p>
+          </div>
+        </a>
+        <a class="game-card" href="projects/airportsim/">
+          <div class="thumb"><img src="projects/airportsim/img/hero-detroit-day.jpg" alt="AirportSim — Detroit Metropolitan Wayne County Airport from above" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">In development — 7.0 &lsquo;Latitude&rsquo;</span>
+            <h3>AirportSim</h3>
+            <p>Build and run an airport. The airlines are the other players. Version 7.0 &lsquo;Latitude&rsquo; is in closed testing; the release date will be announced when the finished game is ready.</p>
+            <p class="go">Explore AirportSim &rarr;</p>
+          </div>
+        </a>
+      </div>
+      <div class="callout" style="margin-top:24px">
+        <p class="eyebrow">Also in development</p>
+        <h3>SpaceVoyage</h3>
+        <p>An endless space voyage across a realistic, generated galaxy — explore, scavenge, and keep your ship alive. In development; more to show as the first playable frame lands.</p>
       </div>
     </div>
   </section>
@@ -115,13 +135,19 @@
       <p class="fine">&copy; 2026 Section Zero Interactive.</p>
     </div>
     <div>
-      <h3>The Game</h3>
+      <h3>The Games</h3>
       <ul>
+        <li><a href="projects/worldforge/">WorldForge</a></li>
         <li><a href="projects/airportsim/">AirportSim</a></li>
+        <li><a href="development/">Roadmap</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>AirportSim</h3>
+      <ul>
         <li><a href="projects/airportsim/airlines.html">The Airlines</a></li>
         <li><a href="projects/airportsim/world.html">The Living World</a></li>
         <li><a href="projects/airportsim/media.html">Screenshots</a></li>
-        <li><a href="development/">Roadmap</a></li>
       </ul>
     </div>
     <div>
