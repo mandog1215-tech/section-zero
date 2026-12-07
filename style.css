@@ -408,3 +408,8 @@ nav.main-nav a[aria-current="page"]::after{
 /* four-frame gallery reads as a balanced 2x2 */
 .gallery.frames{grid-template-columns:repeat(2,1fr)}
 @media(max-width:900px){.gallery.frames{grid-template-columns:1fr}}
+
+/* three game cards + typographic thumb (Blacksite, no captures yet) */
+.game-cards.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.game-cards.three{grid-template-columns:1fr}}
+.thumb-type{display:flex;align-items:center;justify-content:center;min-height:180px;background:var(--charcoal);color:var(--gold-soft);font-weight:800;letter-spacing:.35em;font-size:1.1rem;border:1px solid var(--line)}
