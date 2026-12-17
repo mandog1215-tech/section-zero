@@ -19,19 +19,11 @@ ROOT = os.path.dirname(HERE)
 
 NAV = [
     ("formation-lap", "Formation Lap", "projects/formation-lap/"),
-    ("games", "Games", "index.html#games"),
     ("roadmap", "Roadmap", "development/"),
     ("studio", "Studio", "studio.html"),
 ]
 
-SUBNAVS = {
-    "airportsim": ("AirportSim", [
-        ("overview", "Overview", "projects/airportsim/"),
-        ("airlines", "The Airlines", "projects/airportsim/airlines.html"),
-        ("world", "The Living World", "projects/airportsim/world.html"),
-        ("media", "Screenshots", "projects/airportsim/media.html"),
-    ]),
-}
+SUBNAVS = {}
 
 FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -91,17 +83,10 @@ def footer(root, extra_fine):
         fine += " " + extra_fine
     return (
         '<footer class="site-foot"><div class="wrap">'
-        '<div><h4>Section Zero Interactive</h4><p>An independent game studio. The games on this site are its work, presented here as they stand.</p>'
+        '<div><h4>Section Zero Interactive</h4><p>An independent game studio. Its game is presented here as it stands.</p>'
         '<p class="fine">%s</p></div>'
         '<div><h4>Games</h4><ul>'
-        '<li><a href="{r}projects/formation-lap/">Formation Lap</a></li>'
-        '<li><a href="{r}projects/airportsim/">AirportSim</a></li>'
-        '<li><a href="{r}projects/worldforge/">WorldForge</a></li>'
-        '<li><a href="{r}projects/blacksite/">Blacksite</a></li></ul></div>'
-        '<div><h4>AirportSim</h4><ul>'
-        '<li><a href="{r}projects/airportsim/airlines.html">The Airlines</a></li>'
-        '<li><a href="{r}projects/airportsim/world.html">The Living World</a></li>'
-        '<li><a href="{r}projects/airportsim/media.html">Screenshots</a></li></ul></div>'
+        '<li><a href="{r}projects/formation-lap/">Formation Lap</a></li></ul></div>'
         '<div><h4>Studio</h4><ul>'
         '<li><a href="{r}index.html">Home</a></li>'
         '<li><a href="{r}development/">Roadmap</a></li>'

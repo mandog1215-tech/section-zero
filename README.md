@@ -1,4 +1,4 @@
-# Section Zero Interactive — the studio site
+# Section Zero Interactive · The studio site
 
 The public home of Section Zero Interactive, an independent game studio.
 
@@ -8,13 +8,16 @@ The public home of Section Zero Interactive, an independent game studio.
 
 | Page | File | What it covers |
 |---|---|---|
-| Home | `index.html` | the studio in one line, Formation Lap as the main focus, every game |
+| Home | `index.html` | the studio in one line, with Formation Lap as the main focus |
 | Formation Lap | `projects/formation-lap/` | the racing-series promoter simulation, in active development |
-| AirportSim | `projects/airportsim/` (4 pages) | overview, the airlines, the living world, screenshots; paused at a recorded resume point |
-| WorldForge | `projects/worldforge/` | the world simulation; archived at a completed checkpoint |
-| Blacksite | `projects/blacksite/` | the physics sandbox; archived at a recorded checkpoint |
 | Roadmap | `development/` | Formation Lap's road to 1.0, stage by stage |
 | Studio | `studio.html` | who the studio is and what it stands for |
+
+The site shows Formation Lap only (Andrew's decision, 2026-12-17: the
+other games have stopped developing while this one is built). The
+AirportSim, WorldForge and Blacksite pages were removed from the
+site; their last published state is preserved in this repo's history
+at commit `04ffba1` and can be restored from there.
 
 ## How the site is built
 
@@ -34,8 +37,8 @@ by hand: change the source page, then run the build.
 - `{{root}}` in a page becomes the relative path back to the site root.
 - `{{circuits}}` becomes the Formation Lap circuit sheet, drawn from
   `_source/circuits.json` (the game's own circuit data).
-- The navigation, the AirportSim sub-navigation and the footer are
-  defined once, in `_source/build.py`.
+- The navigation and the footer are defined once, in
+  `_source/build.py`.
 - Jekyll ignores folders that start with an underscore, so nothing in
   `_source/` is published.
 - `style.css` is the whole design system: one typeface (Inter), ink on
